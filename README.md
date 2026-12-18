@@ -1,3 +1,5 @@
+![a](https://make.fun/badge/desk-spec-rego-20261211.svg) ![b](https://make.fun/badge/desk-spec-rego-20261211/LocoLi137/spec-rego/rank.svg) ![c](https://make.fun/badge/desk-spec-rego-20261211/LocoLi137/spec-rego/reward.svg)
+
 # spec-rego: Rego in JavaScript, built to a design
 
 An open effort to write Rego, the policy language of the Open Policy Agent, again in plain JavaScript (ES modules for
